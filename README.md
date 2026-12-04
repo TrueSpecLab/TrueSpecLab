@@ -28,8 +28,8 @@
 ### 🔬 Current Research Focus
 | Research Area | Hardware / Device under Test | Status |
 | :--- | :--- | :--- |
-| **LATEST REPORT** | [Keyboard shortcuts](https://www.youtube.com/watch?v=-OehmilscxY) | `PUBLISHED` |
-| **IN TEST BENCH** | System Telemetry | `TARGET: TBD` |
+| **LATEST REPORT** | [We Upgraded to the Canon R50V (Then Stress-Tested Its Tipping Limit)](https://www.youtube.com/watch?v=-OehmilscxY) | `PUBLISHED` |
+| **IN TEST BENCH** | 72-Hour Deep Freeze: Measuring The Voltage Sag Margin | `TARGET: FEB 21` |
 
 
 > [!TIP] 
