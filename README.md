@@ -30,7 +30,7 @@
 | Research Area | Hardware / Device under Test | Status |
 | :--- | :--- | :--- |
 | **LATEST REPORT** | [We Upgraded to the Canon R50V (Then Stress-Tested Its Tipping Limit)](https://www.youtube.com/watch?v=-OehmilscxY) | `PUBLISHED` |
-| **UPCOMING RELEASE** | *72-Hour Deep Freeze: Measuring The Voltage Sag Margin* (`FEB 21`) | `SCHEDULED` |
+| **IN TEST BENCH** | System Telemetry | `NO SCHEDULED DROP` |
 
 
 > [!TIP] 
