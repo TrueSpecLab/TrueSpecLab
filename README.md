@@ -29,7 +29,7 @@
 
 | Research Area | Hardware / Device under Test | Status |
 | :--- | :--- | :--- |
-| **LATEST REPORT** | [Latest Lab Report](https://youtube.com/@truespeclab) | `PUBLISHED` |
+| **LATEST REPORT** | [We Upgraded to the Canon R50V (Then Stress-Tested Its Tipping Limit)](https://www.youtube.com/watch?v=-OehmilscxY) | `PUBLISHED` |
 | **IN TEST BENCH** | System Telemetry | `NO SCHEDULED DROP` |
 
 
