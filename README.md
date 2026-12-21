@@ -29,7 +29,7 @@
 
 | Research Area | Hardware / Device under Test | Status |
 | :--- | :--- | :--- |
-| **LATEST REPORT** | [We Upgraded to the Canon R50V (Then Stress-Tested Its Tipping Limit)](https://www.youtube.com/watch?v=-OehmilscxY) | `PUBLISHED` |
+| **LATEST REPORT** | [Real Fire vs Math: Coding a Warship](https://www.youtube.com/watch?v=RYsYjqw6jaY) | `PUBLISHED` |
 | **IN TEST BENCH** | System Telemetry | `NO SCHEDULED DROP` |
 
 
